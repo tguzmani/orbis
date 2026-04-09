@@ -1,0 +1,26 @@
+{
+  "name": "@org/orbis-inventory-service-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@org/orbis-inventory-service"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "apps/orbis-inventory-service-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@org/orbis-inventory-service:build",
+          "@org/orbis-inventory-service:serve"
+        ]
+      }
+    }
+  }
+}

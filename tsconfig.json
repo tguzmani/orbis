@@ -2,5 +2,60 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./apps/orbis-api-gateway-e2e"
+    },
+    {
+      "path": "./apps/orbis-api-gateway"
+    },
+    {
+      "path": "./apps/orbis-auth-service-e2e"
+    },
+    {
+      "path": "./apps/orbis-auth-service"
+    },
+    {
+      "path": "./apps/orbis-order-service-e2e"
+    },
+    {
+      "path": "./apps/orbis-order-service"
+    },
+    {
+      "path": "./apps/orbis-payment-service-e2e"
+    },
+    {
+      "path": "./apps/orbis-payment-service"
+    },
+    {
+      "path": "./apps/orbis-inventory-service-e2e"
+    },
+    {
+      "path": "./apps/orbis-inventory-service"
+    },
+    {
+      "path": "./apps/orbis-notification-service-e2e"
+    },
+    {
+      "path": "./apps/orbis-notification-service"
+    },
+    {
+      "path": "./apps/orbis-chaos-service-e2e"
+    },
+    {
+      "path": "./apps/orbis-chaos-service"
+    },
+    {
+      "path": "./libs/shared-resilience"
+    },
+    {
+      "path": "./libs/shared-events"
+    },
+    {
+      "path": "./libs/shared-auth"
+    },
+    {
+      "path": "./libs/shared-observability"
+    }
+  ]
 }

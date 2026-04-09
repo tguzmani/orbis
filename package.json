@@ -1,21 +1,38 @@
 {
-  "name": "@org/source",
+  "name": "orbis",
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {},
   "private": true,
-  "dependencies": {},
   "devDependencies": {
-    "@nx/js": "22.6.2",
+    "@nestjs/common": "^11.1.18",
+    "@nestjs/core": "^11.1.18",
+    "@nestjs/platform-express": "^11.1.18",
+    "@nestjs/schematics": "^11.0.0",
+    "@nestjs/testing": "^11.0.0",
+    "@nx/js": "22.6.4",
+    "@nx/nest": "^22.6.4",
+    "@nx/node": "^22.6.4",
+    "@nx/web": "22.6.4",
+    "@nx/webpack": "22.6.4",
     "@swc-node/register": "1.11.1",
     "@swc/core": "1.15.8",
     "@swc/helpers": "0.5.18",
+    "@types/node": "20.19.9",
     "nx": "22.6.2",
     "prettier": "^2.6.2",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
     "tslib": "^2.3.0",
-    "typescript": "~5.9.2"
+    "typescript": "~5.9.2",
+    "webpack-cli": "^5.1.4"
   },
   "workspaces": [
-    "packages/*"
-  ]
+    "packages/*",
+    "apps/*",
+    "libs/*"
+  ],
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
 }

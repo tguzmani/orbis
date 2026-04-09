@@ -1,0 +1,38 @@
+[
+  {
+    "name": "orbis-api-gateway",
+    "listen": "0.0.0.0:18001",
+    "upstream": "host.docker.internal:3001",
+    "enabled": true
+  },
+  {
+    "name": "orbis-auth-service",
+    "listen": "0.0.0.0:18002",
+    "upstream": "host.docker.internal:3002",
+    "enabled": true
+  },
+  {
+    "name": "orbis-order-service",
+    "listen": "0.0.0.0:18003",
+    "upstream": "host.docker.internal:3003",
+    "enabled": true
+  },
+  {
+    "name": "orbis-payment-service",
+    "listen": "0.0.0.0:18004",
+    "upstream": "host.docker.internal:3004",
+    "enabled": true
+  },
+  {
+    "name": "orbis-inventory-service",
+    "listen": "0.0.0.0:18005",
+    "upstream": "host.docker.internal:3005",
+    "enabled": true
+  },
+  {
+    "name": "orbis-notification-service",
+    "listen": "0.0.0.0:18006",
+    "upstream": "host.docker.internal:3006",
+    "enabled": true
+  }
+]

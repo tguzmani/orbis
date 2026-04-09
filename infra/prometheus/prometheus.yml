@@ -1,0 +1,34 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "orbis-api-gateway"
+    metrics_path: /api/metrics
+    static_configs:
+      - targets: ["host.docker.internal:3001"]
+
+  - job_name: "orbis-auth-service"
+    metrics_path: /api/metrics
+    static_configs:
+      - targets: ["host.docker.internal:3002"]
+
+  - job_name: "orbis-order-service"
+    metrics_path: /api/metrics
+    static_configs:
+      - targets: ["host.docker.internal:3003"]
+
+  - job_name: "orbis-payment-service"
+    metrics_path: /api/metrics
+    static_configs:
+      - targets: ["host.docker.internal:3004"]
+
+  - job_name: "orbis-inventory-service"
+    metrics_path: /api/metrics
+    static_configs:
+      - targets: ["host.docker.internal:3005"]
+
+  - job_name: "orbis-notification-service"
+    metrics_path: /api/metrics
+    static_configs:
+      - targets: ["host.docker.internal:3006"]
